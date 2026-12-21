@@ -9,3 +9,10 @@ dist/
 sushmita-the-series.zip
 pic.png
 pic1.jpeg
+.env.local
+
+backend/.env
+
+backend/.venv/
+
+backend/__pycache__/

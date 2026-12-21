@@ -17,6 +17,7 @@ import Skills from './components/Skills';
 import Achievements from './components/Achievements';
 import ResumeSection from './components/ResumeViewer';
 import FinalCTA from './components/FinalCTA';
+import PortfolioChat from './components/PortfolioChat';
 import { EASE } from './components/fx';
 
 // Overlays are only needed on demand — split them out of the first load.
@@ -128,6 +129,8 @@ function Series() {
           </main>
         </motion.div>
       )}
+
+      {stage === 'home' && !playing && !project && !resumeOpen && <PortfolioChat />}
 
       <Suspense fallback={null}>
         <AnimatePresence>{playing && <PlayIntro key="intro" onClose={closeIntro} />}</AnimatePresence>
